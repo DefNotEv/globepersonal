@@ -1,0 +1,62 @@
+[
+  {
+    "id": "education",
+    "label": "Education",
+    "color": "#60A5FA",
+    "mode": "impact"
+  },
+  {
+    "id": "stem",
+    "label": "STEM Involvement",
+    "color": "#34D399",
+    "mode": "impact"
+  },
+  {
+    "id": "volunteer",
+    "label": "Volunteer Work",
+    "color": "#A78BFA",
+    "mode": "impact"
+  },
+  {
+    "id": "awards",
+    "label": "Awards",
+    "color": "#FBBF24",
+    "mode": "impact"
+  },
+  {
+    "id": "work",
+    "label": "Work Experience",
+    "color": "#FB923C",
+    "mode": "impact"
+  },
+  {
+    "id": "photography",
+    "label": "Photography",
+    "color": "#F472B6",
+    "mode": "story"
+  },
+  {
+    "id": "travel",
+    "label": "Travel",
+    "color": "#2DD4BF",
+    "mode": "story"
+  },
+  {
+    "id": "food",
+    "label": "Food",
+    "color": "#FCD34D",
+    "mode": "story"
+  },
+  {
+    "id": "memories",
+    "label": "Memories",
+    "color": "#C084FC",
+    "mode": "story"
+  },
+  {
+    "id": "favorite-places",
+    "label": "Favorite Places",
+    "color": "#4ADE80",
+    "mode": "story"
+  }
+]

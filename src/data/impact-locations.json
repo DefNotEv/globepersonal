@@ -1,0 +1,212 @@
+[
+  {
+    "id": "markham-home",
+    "name": "Markham",
+    "city": "Markham",
+    "country": "Canada",
+    "lat": 43.8561,
+    "lng": -79.337,
+    "category": "education",
+    "mode": "impact",
+    "title": "Where It All Started",
+    "subtitle": "Markham, Ontario",
+    "description": "Growing up in Markham shaped my curiosity and drive. From robotics competitions to student council leadership and athletics council, this is where I learned to build, lead, and show up for my community.",
+    "image": "https://images.unsplash.com/photo-1517935706615-2717063c2225?w=800&q=80",
+    "tags": ["Robotics", "Student Leadership", "Athletics Council"],
+    "tourOrder": 1,
+    "timeline": [
+      {
+        "year": "2022",
+        "title": "Robotics Team Lead",
+        "description": "Led design and programming for competitive robotics."
+      },
+      {
+        "year": "2023",
+        "title": "Student Council",
+        "description": "Represented student voice and organized school events."
+      },
+      {
+        "year": "2024",
+        "title": "Athletics Council",
+        "description": "Coordinated sports initiatives and school spirit programs."
+      }
+    ],
+    "stats": [
+      { "label": "Years in Markham", "value": "10+" },
+      { "label": "Leadership Roles", "value": "3" },
+      { "label": "Robotics Seasons", "value": "4" }
+    ],
+    "links": [
+      { "label": "School Robotics", "url": "#" }
+    ]
+  },
+  {
+    "id": "toronto-hackathons",
+    "name": "Toronto",
+    "city": "Toronto",
+    "country": "Canada",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "stem",
+    "mode": "impact",
+    "title": "Hackathon Hub",
+    "subtitle": "Toronto, Ontario",
+    "description": "Toronto is where ideas turn into prototypes overnight. Through Hackathons Canada, the Apocalypse Hackathon, and countless tech events, I've built products, met mentors, and pushed my limits in 24–48 hour sprints.",
+    "image": "https://images.unsplash.com/photo-1514565131-fce0801e5785?w=800&q=80",
+    "tags": ["Hackathons Canada", "Apocalypse Hackathon", "Tech Events"],
+    "tourOrder": 2,
+    "timeline": [
+      {
+        "year": "2023",
+        "title": "First Hackathon",
+        "description": "Shipped a working prototype in 24 hours."
+      },
+      {
+        "year": "2024",
+        "title": "Apocalypse Hackathon",
+        "description": "Competed in climate-tech themed challenge."
+      },
+      {
+        "year": "2025",
+        "title": "Hackathons Canada",
+        "description": "Organized and mentored at national events."
+      }
+    ],
+    "stats": [
+      { "label": "Hackathons", "value": "8+" },
+      { "label": "Projects Built", "value": "12" },
+      { "label": "Awards Won", "value": "3" }
+    ],
+    "links": [
+      { "label": "Hackathons Canada", "url": "https://hackathonscanada.com" }
+    ]
+  },
+  {
+    "id": "vancouver-shad",
+    "name": "Vancouver",
+    "city": "Vancouver",
+    "country": "Canada",
+    "lat": 49.2606,
+    "lng": -123.113,
+    "category": "education",
+    "mode": "impact",
+    "title": "SHAD at UBC",
+    "subtitle": "Vancouver, British Columbia",
+    "description": "A transformative month at SHAD on the UBC campus — living in residence, tackling real-world design challenges, and connecting with Canada's brightest young innovators.",
+    "image": "https://images.unsplash.com/photo-1559511265-38d0327f7e33?w=800&q=80",
+    "tags": ["SHAD", "UBC", "Innovation"],
+    "tourOrder": 3,
+    "timeline": [
+      {
+        "year": "2024",
+        "title": "SHAD Program",
+        "description": "Month-long enrichment program at UBC."
+      },
+      {
+        "year": "2024",
+        "title": "Design Challenge",
+        "description": "Led team through iterative product design sprint."
+      }
+    ],
+    "stats": [
+      { "label": "Program Duration", "value": "4 weeks" },
+      { "label": "Team Size", "value": "10" },
+      { "label": "Cities Represented", "value": "50+" }
+    ],
+    "links": [
+      { "label": "SHAD Canada", "url": "https://www.shad.ca" }
+    ]
+  },
+  {
+    "id": "future-university",
+    "name": "Future University",
+    "city": "TBD",
+    "country": "Canada",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "education",
+    "mode": "impact",
+    "title": "Next Chapter",
+    "subtitle": "University — Coming Soon",
+    "description": "Pursuing computer science and interdisciplinary studies. This pin marks the beginning of the next adventure — research, co-ops, and building at scale.",
+    "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80",
+    "tags": ["University", "CS", "Research"],
+    "tourOrder": 4,
+    "stats": [
+      { "label": "Status", "value": "In Progress" },
+      { "label": "Focus", "value": "CS + Design" }
+    ]
+  },
+  {
+    "id": "future-internship",
+    "name": "Future Internship",
+    "city": "TBD",
+    "country": "Global",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "category": "work",
+    "mode": "impact",
+    "title": "Dream Internship",
+    "subtitle": "Tech Industry — Coming Soon",
+    "description": "Building toward impactful internships at companies that push the boundaries of technology, design, and human experience.",
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80",
+    "tags": ["Internship", "Tech", "Innovation"],
+    "tourOrder": 5,
+    "stats": [
+      { "label": "Status", "value": "Seeking" },
+      { "label": "Interests", "value": "Product + Eng" }
+    ]
+  },
+  {
+    "id": "toronto-volunteer",
+    "name": "Toronto Community",
+    "city": "Toronto",
+    "country": "Canada",
+    "lat": 43.6426,
+    "lng": -79.3871,
+    "category": "volunteer",
+    "mode": "impact",
+    "title": "Giving Back",
+    "subtitle": "Community Volunteering",
+    "description": "Volunteering with local STEM outreach programs, mentoring younger students in coding workshops, and supporting community tech literacy initiatives across the GTA.",
+    "image": "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=800&q=80",
+    "tags": ["Mentorship", "STEM Outreach", "Community"],
+    "tourOrder": 6,
+    "stats": [
+      { "label": "Hours Volunteered", "value": "100+" },
+      { "label": "Students Mentored", "value": "50+" }
+    ]
+  },
+  {
+    "id": "markham-awards",
+    "name": "Markham Recognition",
+    "city": "Markham",
+    "country": "Canada",
+    "lat": 43.8594,
+    "lng": -79.3239,
+    "category": "awards",
+    "mode": "impact",
+    "title": "Awards & Recognition",
+    "subtitle": "Academic & Leadership Honors",
+    "description": "Recognized for academic excellence, leadership in STEM, and contributions to school community through various awards and scholarships.",
+    "image": "https://images.unsplash.com/photo-1606761568490-5d179a23c3c0?w=800&q=80",
+    "tags": ["Academic Excellence", "Leadership Award", "STEM Scholarship"],
+    "tourOrder": 7,
+    "timeline": [
+      {
+        "year": "2023",
+        "title": "STEM Excellence Award",
+        "description": "Recognized for outstanding contribution to robotics."
+      },
+      {
+        "year": "2024",
+        "title": "Leadership Scholarship",
+        "description": "Awarded for student council and community impact."
+      }
+    ],
+    "stats": [
+      { "label": "Awards", "value": "5+" },
+      { "label": "Scholarships", "value": "2" }
+    ]
+  }
+]

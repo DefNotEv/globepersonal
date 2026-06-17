@@ -1,0 +1,22 @@
+{
+  "name": "Evelyn Wong",
+  "tagline": "Builder · Leader · Explorer",
+  "bio": [
+    "I'm a student, builder, and community leader passionate about technology, design, and making an impact. From robotics pits to hackathon stages, I love turning ambitious ideas into real products.",
+    "When I'm not coding or leading initiatives, you'll find me exploring new cities, chasing golden-hour light with my camera, or hunting down the best food spots wherever I land."
+  ],
+  "highlights": [
+    "Robotics team lead & STEM advocate",
+    "Hackathon organizer & competitor",
+    "SHAD alum · UBC Vancouver",
+    "Student council & athletics council",
+    "100+ volunteer hours mentoring youth"
+  ],
+  "email": "evelyn@example.com",
+  "socials": [
+    { "platform": "github", "url": "https://github.com", "label": "GitHub" },
+    { "platform": "linkedin", "url": "https://linkedin.com", "label": "LinkedIn" },
+    { "platform": "twitter", "url": "https://twitter.com", "label": "X / Twitter" },
+    { "platform": "instagram", "url": "https://instagram.com", "label": "Instagram" }
+  ]
+}
