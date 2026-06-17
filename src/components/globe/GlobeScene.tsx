@@ -31,6 +31,7 @@ function SceneContent() {
         pin.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
         pin.city.toLowerCase().includes(searchQuery.toLowerCase()) ||
         pin.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        pin.subtitle?.toLowerCase().includes(searchQuery.toLowerCase()) ||
         pin.tags?.some((t) =>
           t.toLowerCase().includes(searchQuery.toLowerCase())
         );

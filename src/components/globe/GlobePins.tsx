@@ -12,6 +12,10 @@ interface GlobePinsProps {
   locations: LocationPin[];
 }
 
+const PIN_LENGTH = 0.11;
+const STICK_RADIUS = 0.0035;
+const TIP_RADIUS = 0.009;
+
 function Pin({
   location,
   color,
@@ -50,23 +54,38 @@ function Pin({
 
   return (
     <group ref={groupRef} position={position} quaternion={quaternion}>
-      <mesh onClick={handleClick} onPointerOver={() => (document.body.style.cursor = "pointer")} onPointerOut={() => (document.body.style.cursor = "default")}>
-        <sphereGeometry args={[0.04, 16, 16]} />
+      <mesh
+        position={[0, PIN_LENGTH / 2, 0]}
+        onClick={handleClick}
+        onPointerOver={() => (document.body.style.cursor = "pointer")}
+        onPointerOut={() => (document.body.style.cursor = "default")}
+      >
+        <cylinderGeometry args={[STICK_RADIUS * 0.6, STICK_RADIUS, PIN_LENGTH, 6]} />
         <meshStandardMaterial
           color={color}
           emissive={color}
-          emissiveIntensity={isSelected ? 1.2 : 0.6}
+          emissiveIntensity={isSelected ? 1.0 : 0.55}
           toneMapped={false}
         />
       </mesh>
-      <mesh position={[0, 0.06, 0]}>
-        <cylinderGeometry args={[0.008, 0.008, 0.08, 8]} />
-        <meshStandardMaterial color={color} emissive={color} emissiveIntensity={0.4} />
+      <mesh position={[0, PIN_LENGTH, 0]}>
+        <sphereGeometry args={[TIP_RADIUS, 10, 10]} />
+        <meshStandardMaterial
+          color={color}
+          emissive={color}
+          emissiveIntensity={isSelected ? 1.3 : 0.75}
+          toneMapped={false}
+        />
       </mesh>
       {isSelected && (
-        <mesh position={[0, 0.12, 0]}>
-          <ringGeometry args={[0.06, 0.09, 32]} />
-          <meshBasicMaterial color={color} transparent opacity={0.5} side={THREE.DoubleSide} />
+        <mesh position={[0, PIN_LENGTH + 0.012, 0]} rotation={[Math.PI / 2, 0, 0]}>
+          <ringGeometry args={[0.018, 0.028, 32]} />
+          <meshBasicMaterial
+            color={color}
+            transparent
+            opacity={0.55}
+            side={THREE.DoubleSide}
+          />
         </mesh>
       )}
     </group>

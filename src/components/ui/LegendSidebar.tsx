@@ -6,6 +6,7 @@ import {
   getCategoriesForMode,
   getLocationsForMode,
   getCategoryColor,
+  getPinSidebarLabels,
 } from "@/lib/data";
 
 export default function LegendSidebar() {
@@ -31,6 +32,8 @@ export default function LegendSidebar() {
     const searchMatch =
       !searchQuery ||
       pin.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+      pin.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+      pin.subtitle?.toLowerCase().includes(searchQuery.toLowerCase()) ||
       pin.city.toLowerCase().includes(searchQuery.toLowerCase());
     return categoryMatch && searchMatch;
   });
@@ -135,7 +138,9 @@ export default function LegendSidebar() {
                 Locations ({locations.length})
               </h3>
               <div className="space-y-2">
-                {locations.map((pin) => (
+                {locations.map((pin) => {
+                  const { primary, secondary } = getPinSidebarLabels(pin);
+                  return (
                   <button
                     key={pin.id}
                     onClick={() => handleLocationClick(pin)}
@@ -147,14 +152,15 @@ export default function LegendSidebar() {
                     />
                     <div>
                       <p className="text-sm font-medium text-white group-hover:text-blue-200">
-                        {pin.name}
+                        {primary}
                       </p>
-                      <p className="text-xs text-white/40">
-                        {pin.city}, {pin.country}
-                      </p>
+                      {secondary && (
+                        <p className="text-xs text-white/40">{secondary}</p>
+                      )}
                     </div>
                   </button>
-                ))}
+                  );
+                })}
                 {locations.length === 0 && (
                   <p className="text-sm text-white/30">No locations match your filters.</p>
                 )}

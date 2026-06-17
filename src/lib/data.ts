@@ -23,6 +23,27 @@ export function getCategoryLabel(categoryId: string): string {
   return categories.find((c) => c.id === categoryId)?.label ?? categoryId;
 }
 
+export function getPinSidebarLabels(pin: LocationPin): {
+  primary: string;
+  secondary: string;
+} {
+  switch (pin.category) {
+    case "education":
+      return { primary: pin.name, secondary: pin.title };
+    case "work":
+    case "stem":
+    case "volunteer":
+      return { primary: pin.title, secondary: pin.name };
+    case "awards":
+      return { primary: pin.title, secondary: pin.subtitle ?? "" };
+    default:
+      return {
+        primary: pin.title,
+        secondary: pin.subtitle ?? `${pin.city}, ${pin.country}`,
+      };
+  }
+}
+
 export function getCategoriesForMode(mode: "impact" | "story"): CategoryConfig[] {
   return categories.filter((c) => c.mode === mode);
 }
